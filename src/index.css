@@ -1,0 +1,19 @@
+
+/* Configuración general de la página */
+body {
+  margin: 0;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Ajuste para dispositivos pequeños */
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .contenedor {
+    margin: 20px;
+    padding: 20px;
+  }
+}

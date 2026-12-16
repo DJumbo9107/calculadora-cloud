@@ -1,0 +1,105 @@
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Título */
+h1 {
+  color: #1e3a8a;
+  text-align: center;
+}
+
+/* Descripción */
+p {
+  color: #555;
+}
+
+/* Etiquetas */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Campos */
+input {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Botón */
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 25px;
+  padding: 18px;
+  background: #eff6ff;
+  border-radius: 8px;
+  color: #1e3a8a;
+}
+
+/* Sección del historial */
+.historial {
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+}
+
+/* Cada registro guardado */
+.registro {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f8fafc;
+  border-left: 4px solid #2563eb;
+  border-radius: 6px;
+}
+
+.registro p {
+  margin: 6px 0;
+}
+
+.registro h3 {
+  color: #1e3a8a;
+}
+
+/* Botón para eliminar registros */
+.btn-eliminar {
+  margin-top: 10px;
+  padding: 9px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Efecto al pasar el cursor */
+.btn-eliminar:hover {
+  background: #991b1b;
+}
